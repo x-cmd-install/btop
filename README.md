@@ -14,13 +14,13 @@ x install btop
 
 ## Code insight
 
-Total: **37,295** lines of code across **70** files in the top 5 languages.
+Total: **37,336** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 16,214 | 1,252 | 2,265 | 21 |
+| Cpp | 16,254 | 1,259 | 2,275 | 21 |
 | CHeader | 16,187 | 5,507 | 2,605 | 25 |
-| CppHeader | 2,591 | 383 | 326 | 13 |
+| CppHeader | 2,592 | 384 | 327 | 13 |
 | C | 1,268 | 62 | 298 | 4 |
 | Yaml | 560 | 1 | 69 | 7 |
 
@@ -32,27 +32,27 @@ Total: **37,295** lines of code across **70** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.4.8` (2026-10-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-28
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 35,559 · **Forks**: 1,275 · **Open issues**: 1,047 · **Contributors**: 180
+- **Stars**: 35,571 · **Forks**: 1,275 · **Open issues**: 1,048 · **Contributors**: 181
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 499 · **Open PRs**: 132 · **Closed issues**: 550 · **Open issues**: 497 · **Commits**: 1694
+- **Releases**: 56 · **Merged PRs**: 500 · **Open PRs**: 131 · **Closed issues**: 552 · **Open issues**: 496 · **Commits**: 1696
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 9 | 17 | 4 | 12 | 9 |
-| last60d | 2026-09-29 | 1 | 20 | 47 | 9 | 33 | 23 |
-| 90d | 2026-08-30 | 1 | 38 | 65 | 14 | 47 | 40 |
-| last180d | 2026-06-01 | 1 | 77 | 96 | 22 | 79 | 80 |
-| 360d | 2025-12-03 | 3 | 178 | 116 | 90 | 127 | 238 |
-| last720d | 2024-12-08 | 8 | 312 | 124 | 194 | 226 | 580 |
+| 30d | 2026-10-30 | 0 | 8 | 16 | 4 | 11 | 9 |
+| last60d | 2026-09-30 | 1 | 20 | 46 | 9 | 32 | 23 |
+| 90d | 2026-08-31 | 1 | 37 | 65 | 15 | 46 | 40 |
+| last180d | 2026-06-02 | 1 | 76 | 95 | 23 | 78 | 81 |
+| 360d | 2025-12-04 | 3 | 178 | 115 | 91 | 125 | 239 |
+| last720d | 2024-12-09 | 8 | 313 | 123 | 196 | 225 | 582 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for btop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:54:07Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:36:15Z._
