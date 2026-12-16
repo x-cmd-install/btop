@@ -32,27 +32,27 @@ Total: **37,179** lines of code across **67** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.4.8` (2026-10-25)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 35,751 · **Forks**: 1,310 · **Open issues**: 1,058 · **Contributors**: 181
+- **Stars**: 35,755 · **Forks**: 1,312 · **Open issues**: 1,059 · **Contributors**: 181
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 506 · **Open PRs**: 138 · **Closed issues**: 555 · **Open issues**: 503 · **Commits**: 1702
+- **Releases**: 56 · **Merged PRs**: 507 · **Open PRs**: 138 · **Closed issues**: 555 · **Open issues**: 504 · **Commits**: 1703
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 7 | 18 | 5 | 14 | 7 |
-| last60d | 2026-10-16 | 1 | 21 | 37 | 8 | 28 | 20 |
-| 90d | 2026-09-16 | 1 | 33 | 67 | 15 | 48 | 31 |
-| last180d | 2026-06-18 | 1 | 77 | 98 | 24 | 79 | 75 |
-| 360d | 2025-12-20 | 3 | 178 | 122 | 88 | 131 | 229 |
-| last720d | 2024-12-25 | 8 | 318 | 130 | 198 | 227 | 586 |
+| 30d | 2026-11-16 | 0 | 8 | 18 | 5 | 14 | 8 |
+| last60d | 2026-10-17 | 1 | 22 | 36 | 7 | 29 | 21 |
+| 90d | 2026-09-17 | 1 | 34 | 66 | 15 | 49 | 32 |
+| last180d | 2026-06-19 | 1 | 77 | 98 | 24 | 79 | 76 |
+| 360d | 2025-12-21 | 3 | 179 | 122 | 88 | 132 | 230 |
+| last720d | 2024-12-26 | 8 | 319 | 130 | 198 | 228 | 587 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for btop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:22:58Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:50:13Z._
