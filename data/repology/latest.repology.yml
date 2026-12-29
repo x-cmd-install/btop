@@ -1,24 +1,33 @@
-- repo: stalix_dev
-  srcname: bin/btop++
-  binname: bin/btop++
-  visiblename: bin/btop++
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: btop
+  visiblename: btop
   version: 1.4.8
   origversion: null
   status: newest
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: starkos
-  subrepo: extra
+    - volkerdi@slackware.com
+- repo: pclinuxos
   srcname: btop
   visiblename: btop
   version: 1.4.8
-  origversion: 1.4.8-1
+  origversion: 1.4.8-1pclos2026
   status: newest
-  summary: A monitor for system resources
+  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes
+  categories:
+    - Monitoring
+- repo: nix_stable_24_11
+  srcname: btop-rocm
+  visiblename: btop
+  version: 1.4.0
+  origversion: null
+  status: outdated
+  summary: Monitor of resources
   maintainers:
-    - starkos@disroot.org
+    - khaneliman12@gmail.com
+    - rmcgibbo@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: aerynos
   srcname: btop
   visiblename: btop
@@ -28,39 +37,6 @@
   summary: Resource monitor TUI
   licenses:
     - Apache-2.0
-- repo: chromebrew
-  srcname: btop
-  visiblename: btop
-  version: 1.4.8
-  origversion: null
-  status: newest
-  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes.
-  licenses:
-    - Apache-2.0
-- repo: openbsd
-  srcname: sysutils/btop
-  binname: btop
-  visiblename: sysutils/btop
-  version: 1.4.8
-  origversion: null
-  status: newest
-  summary: resource monitor
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - sysutils
-- repo: aosc
-  srcname: app-utils/btop
-  binname: btop
-  visiblename: btop
-  version: 1.4.8
-  origversion: null
-  status: newest
-  summary: Terminal system resource and status monitor
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: alpine_3_18
   subrepo: community
   srcname: btop
@@ -139,19 +115,6 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: btop
-  visiblename: btop
-  version: 1.4.5
-  origversion: null
-  status: outdated
-  summary: Monitor of resources
-  maintainers:
-    - khaneliman12@gmail.com
-    - rmcgibbo@gmail.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_22
   subrepo: community
   srcname: btop
@@ -269,6 +232,15 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: scoop
+  subrepo: main
+  binname: btop
+  visiblename: btop
+  version: 1.0.5
+  origversion: null
+  status: outdated
+  licenses:
+    - Apache-2.0
 - repo: alt_p11
   srcname: btop
   binnames:
@@ -301,6 +273,18 @@
     - Apache-2.0
   categories:
     - Monitoring
+- repo: aosc
+  srcname: app-utils/btop
+  binname: btop
+  visiblename: btop
+  version: 1.4.8
+  origversion: null
+  status: newest
+  summary: Terminal system resource and status monitor
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: arch
   subrepo: extra
   srcname: btop
@@ -355,6 +339,15 @@
   origversion: 1.4.8-r0
   status: newest
   summary: TUI monitor of system resources (manual pages)
+  licenses:
+    - Apache-2.0
+- repo: chromebrew
+  srcname: btop
+  visiblename: btop
+  version: 1.4.8
+  origversion: null
+  status: newest
+  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes.
   licenses:
     - Apache-2.0
 - repo: cygwin
@@ -424,6 +417,19 @@
     - otto@debian.org
   categories:
     - misc
+- repo: nix_stable_25_05
+  srcname: btop
+  visiblename: btop
+  version: 1.4.4
+  origversion: null
+  status: outdated
+  summary: Monitor of resources
+  maintainers:
+    - khaneliman12@gmail.com
+    - rmcgibbo@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
 - repo: debian_unstable
   subrepo: sid/main
   srcname: btop
@@ -543,6 +549,16 @@
     - Apache-2.0 AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
+- repo: slackbuilds
+  srcname: system/btop
+  visiblename: system/btop
+  version: 1.4.4
+  origversion: null
+  status: outdated
+  maintainers:
+    - ponce@slackbuilds.org
+  categories:
+    - system
 - repo: fedora_40
   subrepo: release
   srcname: btop
@@ -553,20 +569,6 @@
   visiblename: btop
   version: 1.3.2
   origversion: 1.3.2-1.fc40
-  status: legacy
-  summary: Modern and colorful command line resource monitor that shows usage and stats
-  licenses:
-    - Apache-2.0 and MIT and Public Domain
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: btop
-  binnames:
-    - btop
-  visiblename: btop
-  version: 1.3.2
-  origversion: 1.3.2-2.fc41
   status: legacy
   summary: Modern and colorful command line resource monitor that shows usage and stats
   licenses:
@@ -587,18 +589,18 @@
     - Apache-2.0 AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: btop
   binnames:
     - btop
   visiblename: btop
-  version: 1.4.0
-  origversion: 1.4.0-2.fc42
+  version: 1.3.2
+  origversion: 1.3.2-2.fc41
   status: legacy
   summary: Modern and colorful command line resource monitor that shows usage and stats
   licenses:
-    - Apache-2.0 AND LicenseRef-Fedora-Public-Domain
+    - Apache-2.0 and MIT and Public Domain
   categories:
     - Unspecified
 - repo: fedora_42
@@ -613,6 +615,27 @@
   summary: Modern and colorful command line resource monitor that shows usage and stats
   licenses:
     - Apache-2.0 AND ISC AND MIT AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+- repo: homebrew
+  srcname: btop
+  visiblename: btop
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Resource monitor. C++ version and continuation of bashtop and bpytop
+- repo: fedora_42
+  subrepo: release
+  srcname: btop
+  binnames:
+    - btop
+  visiblename: btop
+  version: 1.4.0
+  origversion: 1.4.0-2.fc42
+  status: legacy
+  summary: Modern and colorful command line resource monitor that shows usage and stats
+  licenses:
+    - Apache-2.0 AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
 - repo: fedora_43
@@ -657,18 +680,6 @@
     - Apache-2.0 AND ISC AND MIT AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
-- repo: nix_stable_24_11
-  srcname: btop
-  visiblename: btop
-  version: 1.4.0
-  origversion: null
-  status: outdated
-  summary: Monitor of resources
-  maintainers:
-    - khaneliman12@gmail.com
-    - rmcgibbo@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: fedora_44
   subrepo: release
   srcname: btop
@@ -704,7 +715,7 @@
     - btop
   visiblename: btop
   version: 1.4.7
-  origversion: 1.4.7-2.fc45
+  origversion: 1.4.7-3.fc46
   status: outdated
   summary: Modern and colorful command line resource monitor that shows usage and stats
   licenses:
@@ -768,13 +779,6 @@
   origversion: null
   status: newest
   summary: Resource monitor. C++ version and continuation of bashtop and bpytop
-- repo: homebrew
-  srcname: btop
-  visiblename: btop
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Resource monitor. C++ version and continuation of bashtop and bpytop
 - repo: kali_rolling
   subrepo: main
   srcname: btop
@@ -825,19 +829,6 @@
     - MIT
   categories:
     - sys-process
-- repo: nix_stable_25_11
-  srcname: btop-cuda
-  visiblename: btop
-  version: 1.4.5
-  origversion: null
-  status: outdated
-  summary: Monitor of resources
-  maintainers:
-    - khaneliman12@gmail.com
-    - rmcgibbo@gmail.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - Apache-2.0
 - repo: liguros_stable
   srcname: sys-process/btop
   visiblename: sys-process/btop
@@ -853,6 +844,15 @@
     - MIT
   categories:
     - sys-process
+- repo: slackware_current
+  subrepo: slackware
+  binname: btop
+  visiblename: btop
+  version: 1.4.8
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
 - repo: liguros_develop
   srcname: sys-process/btop
   visiblename: sys-process/btop
@@ -930,9 +930,9 @@
   srcname: btop
   binname: btop
   visiblename: btop
-  version: 1.4.7
-  origversion: 1.4.7-1
-  status: outdated
+  version: 1.4.8
+  origversion: 1.4.8-1
+  status: newest
   summary: A monitor of system resources, bpytop ported to C++
   licenses:
     - Apache-2.0
@@ -982,19 +982,8 @@
     - rmcgibbo@gmail.com
   licenses:
     - Apache-2.0
-- repo: stalix
-  srcname: bin/btop++
-  binname: bin/btop++
-  visiblename: bin/btop++
-  version: 1.4.8
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: nix_stable_24_11
-  srcname: btop-rocm
+  srcname: btop
   visiblename: btop
   version: 1.4.0
   origversion: null
@@ -1005,19 +994,17 @@
     - rmcgibbo@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
+- repo: pardus_21
+  subrepo: contrib
   srcname: btop
+  binnames:
+    - btop
   visiblename: btop
-  version: 1.4.4
-  origversion: null
+  version: 1.2.7
+  origversion: 1.2.7-1~bpo11+1~21
   status: outdated
-  summary: Monitor of resources
   maintainers:
-    - khaneliman12@gmail.com
-    - rmcgibbo@gmail.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - Apache-2.0
+    - marius@ubports.com
 - repo: nix_stable_25_05
   srcname: btop-cuda
   visiblename: btop
@@ -1035,6 +1022,32 @@
   srcname: btop-rocm
   visiblename: btop
   version: 1.4.4
+  origversion: null
+  status: outdated
+  summary: Monitor of resources
+  maintainers:
+    - khaneliman12@gmail.com
+    - rmcgibbo@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: btop
+  visiblename: btop
+  version: 1.4.5
+  origversion: null
+  status: outdated
+  summary: Monitor of resources
+  maintainers:
+    - khaneliman12@gmail.com
+    - rmcgibbo@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: btop-cuda
+  visiblename: btop
+  version: 1.4.5
   origversion: null
   status: outdated
   summary: Monitor of resources
@@ -1141,6 +1154,32 @@
     - nix@sigmasquadron.net
   licenses:
     - Apache-2.0
+- repo: parrot
+  subrepo: parrot/main
+  srcname: btop
+  binnames:
+    - btop
+  visiblename: btop
+  version: 1.3.2
+  origversion: 1.3.2-0.1
+  status: outdated
+  maintainers:
+    - mariogrip@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: btop
+  binnames:
+    - btop
+  visiblename: btop
+  version: 1.3.2
+  origversion: 1.3.2-0.1
+  status: outdated
+  maintainers:
+    - mariogrip@debian.org
+  categories:
+    - misc
 - repo: nix_unstable
   srcname: btop
   visiblename: btop
@@ -1183,6 +1222,18 @@
     - nix@sigmasquadron.net
   licenses:
     - Apache-2.0
+- repo: openbsd
+  srcname: sysutils/btop
+  binname: btop
+  visiblename: sysutils/btop
+  version: 1.4.8
+  origversion: 1.4.8p2
+  status: newest
+  summary: resource monitor
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - sysutils
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: btop
@@ -1264,7 +1315,7 @@
     - btop-debugsource
   visiblename: btop
   version: 1.4.7
-  origversion: 1.4.7+git20260501.6e39144-1.2
+  origversion: 1.4.7+git20260501.6e39144-1.3
   status: outdated
   summary: Usage and stats for processor, memory, disks, network and processes
   licenses:
@@ -1305,52 +1356,6 @@
   summary: A monitor of system resources, bpytop ported to C++
   maintainers:
     - wiz28@pm.me
-- repo: pardus_21
-  subrepo: contrib
-  srcname: btop
-  binnames:
-    - btop
-  visiblename: btop
-  version: 1.2.7
-  origversion: 1.2.7-1~bpo11+1~21
-  status: outdated
-  maintainers:
-    - marius@ubports.com
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: btop
-  binnames:
-    - btop
-  visiblename: btop
-  version: 1.3.2
-  origversion: 1.3.2-0.1
-  status: outdated
-  maintainers:
-    - mariogrip@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: btop
-  binnames:
-    - btop
-  visiblename: btop
-  version: 1.3.2
-  origversion: 1.3.2-0.1
-  status: outdated
-  maintainers:
-    - mariogrip@debian.org
-  categories:
-    - misc
-- repo: pclinuxos
-  srcname: btop
-  visiblename: btop
-  version: 1.4.8
-  origversion: 1.4.8-1pclos2026
-  status: newest
-  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes
-  categories:
-    - Monitoring
 - repo: pisi_main
   subrepo: main
   srcname: util/admin/btop
@@ -1404,9 +1409,9 @@
 - repo: pld
   srcname: btop
   visiblename: btop
-  version: 1.4.6
-  origversion: 1.4.6-1
-  status: outdated
+  version: 1.4.8
+  origversion: 1.4.8-1
+  status: newest
 - repo: ptxdist
   srcname: btop
   visiblename: btop
@@ -1503,43 +1508,6 @@
     - Apache License
   categories:
     - Monitoring
-- repo: scoop
-  subrepo: main
-  binname: btop
-  visiblename: btop
-  version: 1.0.5
-  origversion: null
-  status: outdated
-  licenses:
-    - Apache-2.0
-- repo: slackbuilds
-  srcname: system/btop
-  visiblename: system/btop
-  version: 1.4.4
-  origversion: null
-  status: outdated
-  maintainers:
-    - ponce@slackbuilds.org
-  categories:
-    - system
-- repo: slackware_current
-  subrepo: slackware
-  binname: btop
-  visiblename: btop
-  version: 1.4.8
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: btop
-  visiblename: btop
-  version: 1.4.8
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: slitaz_i486
   srcname: btop
   binname: btop
@@ -1559,9 +1527,9 @@
   srcname: btop
   binname: btop
   visiblename: btop
-  version: 1.4.7
+  version: 1.4.8
   origversion: null
-  status: outdated
+  status: newest
   summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes.
   maintainers:
     - ceel@netcourrier.com
@@ -1598,25 +1566,6 @@
     - Apache-2.0
   categories:
     - debug
-- repo: vylen
-  subrepo: community
-  srcname: btop
-  visiblename: btop
-  version: 1.4.8
-  origversion: 1.4.8-1
-  status: newest
-  summary: A monitor for system resources
-  maintainers:
-    - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q117382602
-  visiblename: btop
-  version: 1.4.8
-  origversion: null
-  status: newest
-  summary: monitor of resources, similar to top, bmon
-  licenses:
-    - Apache License 2.0
 - repo: spack
   srcname: btop
   visiblename: btop
@@ -1627,6 +1576,38 @@
     - alalazo@spack
   licenses:
     - Apache-2.0
+- repo: stalix
+  srcname: bin/btop++
+  binname: bin/btop++
+  visiblename: bin/btop++
+  version: 1.4.8
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/btop++
+  binname: bin/btop++
+  visiblename: bin/btop++
+  version: 1.4.8
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: starkos
+  subrepo: extra
+  srcname: btop
+  visiblename: btop
+  version: 1.4.8
+  origversion: 1.4.8-1
+  status: newest
+  summary: A monitor for system resources
+  maintainers:
+    - starkos@disroot.org
 - repo: t2
   srcname: btop
   visiblename: btop
@@ -1741,6 +1722,18 @@
     - otto@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: btop-git
+  binname: btop-git
+  visiblename: btop-git
+  version: 1.4.4.r1292.bdddfc4
+  origversion: 1.4.4.r1292.bdddfc4-1
+  status: rolling
+  summary: A monitor of resources
+  maintainers:
+    - vnepogodin@aur
+  licenses:
+    - Apache-2.0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: btop
@@ -1754,3 +1747,13 @@
     - runningdroid@zoho.com
   licenses:
     - Apache-2.0
+- repo: vylen
+  subrepo: community
+  srcname: btop
+  visiblename: btop
+  version: 1.4.8
+  origversion: 1.4.8-1
+  status: newest
+  summary: A monitor of system resources, bpytop ported to C++
+  maintainers:
+    - wonkru-dev@proton.me
