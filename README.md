@@ -37,22 +37,22 @@ Total: **37,190** lines of code across **67** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,891 · **Forks**: 1,340 · **Open issues**: 1,064 · **Contributors**: 182
+- **Stars**: 35,906 · **Forks**: 1,342 · **Open issues**: 1,064 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 509 · **Open PRs**: 143 · **Closed issues**: 556 · **Open issues**: 508 · **Commits**: 1705
+- **Releases**: 56 · **Merged PRs**: 509 · **Open PRs**: 147 · **Closed issues**: 556 · **Open issues**: 508 · **Commits**: 1705
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 8 | 16 | 2 | 14 | 9 |
-| last60d | 2026-10-30 | 0 | 16 | 32 | 7 | 24 | 17 |
-| 90d | 2026-09-30 | 1 | 29 | 59 | 12 | 45 | 30 |
-| last180d | 2026-07-02 | 1 | 71 | 98 | 22 | 78 | 72 |
-| 360d | 2026-01-03 | 2 | 173 | 124 | 84 | 128 | 215 |
-| last720d | 2025-01-08 | 8 | 321 | 134 | 198 | 226 | 589 |
+| 30d | 2026-11-30 | 0 | 8 | 21 | 2 | 12 | 9 |
+| last60d | 2026-10-31 | 0 | 16 | 36 | 7 | 24 | 17 |
+| 90d | 2026-10-01 | 1 | 29 | 64 | 10 | 45 | 30 |
+| last180d | 2026-07-03 | 1 | 71 | 103 | 22 | 78 | 72 |
+| 360d | 2026-01-04 | 2 | 170 | 129 | 84 | 128 | 215 |
+| last720d | 2025-01-09 | 8 | 321 | 138 | 197 | 225 | 589 |
 
 ## Release assets
 
@@ -70,25 +70,6 @@ Total: **37,190** lines of code across **67** files in the top 5 languages.
 | [btop-s390x-ibm-linux-musl.tar.gz](https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-s390x-ibm-linux-musl.tar.gz) | 1.3 MiB | `native/unknown` |
 | [btop-x86_64-unknown-linux-musl.tar.gz](https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-x86_64-unknown-linux-musl.tar.gz) | 1.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **138** distros on [repology.org](https://repology.org/project/btop). **58** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.8` | ✅ latest |
-| Debian 14 | `1.4.8` | ✅ latest |
-| Debian 13 | `1.3.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.4.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.0` | ⚠️ outdated |
-| Arch | `1.4.8` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.4.7` | ⚠️ outdated |
-| Nix unstable | `1.4.8` | ✅ latest |
-| Void | `1.4.8` | ✅ latest |
-| Alpine edge | `1.4.8` | ✅ latest |
-| openSUSE Tumbleweed | `1.4.7` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for btop lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `btop` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +79,4 @@ Install metadata for btop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:10:31Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:25:58Z._

@@ -37,22 +37,22 @@ x install btop
 
 ## 流行度
 
-- **Star**: 35,891 · **Fork**: 1,340 · **开放 issue**: 1,064 · **贡献者**: 182
+- **Star**: 35,906 · **Fork**: 1,342 · **开放 issue**: 1,064 · **贡献者**: 182
 
 ## 累计统计
 
-- **发布数**: 56 · **已合并 PR**: 509 · **开放 PR**: 143 · **已关闭 issue**: 556 · **开放 issue**: 508 · **提交数**: 1705
+- **发布数**: 56 · **已合并 PR**: 509 · **开放 PR**: 147 · **已关闭 issue**: 556 · **开放 issue**: 508 · **提交数**: 1705
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 8 | 16 | 2 | 14 | 9 |
-| last60d | 2026-10-30 | 0 | 16 | 32 | 7 | 24 | 17 |
-| 90d | 2026-09-30 | 1 | 29 | 59 | 12 | 45 | 30 |
-| last180d | 2026-07-02 | 1 | 71 | 98 | 22 | 78 | 72 |
-| 360d | 2026-01-03 | 2 | 173 | 124 | 84 | 128 | 215 |
-| last720d | 2025-01-08 | 8 | 321 | 134 | 198 | 226 | 589 |
+| 30d | 2026-11-30 | 0 | 8 | 21 | 2 | 12 | 9 |
+| last60d | 2026-10-31 | 0 | 16 | 36 | 7 | 24 | 17 |
+| 90d | 2026-10-01 | 1 | 29 | 64 | 10 | 45 | 30 |
+| last180d | 2026-07-03 | 1 | 71 | 103 | 22 | 78 | 72 |
+| 360d | 2026-01-04 | 2 | 170 | 129 | 84 | 128 | 215 |
+| last720d | 2025-01-09 | 8 | 321 | 138 | 197 | 225 | 589 |
 
 ## Release 资产
 
@@ -70,25 +70,6 @@ x install btop
 | [btop-s390x-ibm-linux-musl.tar.gz](https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-s390x-ibm-linux-musl.tar.gz) | 1.3 MiB | `native/unknown` |
 | [btop-x86_64-unknown-linux-musl.tar.gz](https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-x86_64-unknown-linux-musl.tar.gz) | 1.0 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/btop) 上共有 **138** 个发行版报告此项目。**58** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.4.8` | ✅ latest |
-| Debian 14 | `1.4.8` | ✅ latest |
-| Debian 13 | `1.3.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.4.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.0` | ⚠️ outdated |
-| Arch | `1.4.8` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.4.7` | ⚠️ outdated |
-| Nix unstable | `1.4.8` | ✅ latest |
-| Void | `1.4.8` | ✅ latest |
-| Alpine edge | `1.4.8` | ✅ latest |
-| openSUSE Tumbleweed | `1.4.7` | ⚠️ outdated |
-
 ## 改进这些数据
 
 btop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `btop` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -98,4 +79,4 @@ btop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:10:31Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:25:59Z._
