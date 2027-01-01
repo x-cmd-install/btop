@@ -37,22 +37,22 @@ Total: **37,190** lines of code across **67** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,915 · **Forks**: 1,347 · **Open issues**: 1,064 · **Contributors**: 182
+- **Stars**: 35,922 · **Forks**: 1,347 · **Open issues**: 1,066 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 513 · **Open PRs**: 143 · **Closed issues**: 556 · **Open issues**: 508 · **Commits**: 1709
+- **Releases**: 56 · **Merged PRs**: 513 · **Open PRs**: 144 · **Closed issues**: 556 · **Open issues**: 510 · **Commits**: 1709
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 12 | 17 | 2 | 12 | 13 |
-| last60d | 2026-11-01 | 0 | 20 | 32 | 7 | 22 | 21 |
-| 90d | 2026-10-02 | 1 | 33 | 60 | 10 | 45 | 34 |
-| last180d | 2026-07-04 | 1 | 75 | 98 | 22 | 78 | 76 |
-| 360d | 2026-01-05 | 2 | 174 | 125 | 82 | 127 | 219 |
-| last720d | 2025-01-10 | 8 | 325 | 134 | 197 | 225 | 593 |
+| 30d | 2026-12-02 | 0 | 12 | 18 | 2 | 13 | 13 |
+| last60d | 2026-11-02 | 0 | 20 | 31 | 7 | 24 | 21 |
+| 90d | 2026-10-03 | 1 | 32 | 60 | 10 | 46 | 34 |
+| last180d | 2026-07-05 | 1 | 75 | 99 | 22 | 79 | 76 |
+| 360d | 2026-01-06 | 2 | 173 | 125 | 82 | 128 | 219 |
+| last720d | 2025-01-11 | 8 | 325 | 135 | 197 | 227 | 593 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for btop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:21:00Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:54:35Z._
